@@ -1,0 +1,7 @@
+Descrição do Projeto
+
+Este projeto propõe a implementação de uma árvore de busca binária balanceada, cujo principal desafio é manter o balanceamento da estrutura de dados para garantir um menor custo nas operações de busca, inserção e remoção.
+
+O balanceamento é essencial para evitar o desbalanceamento da árvore, situação em que os nós (ou “folhas”) se concentram em apenas um lado, degradando o desempenho e fazendo com que a estrutura se comporte de forma semelhante a uma lista encadeada.
+
+Diferentemente de uma árvore binária de busca convencional, a árvore balanceada possui mecanismos automáticos de balanceamento, que são executados sempre que necessário, assegurando que a altura da árvore permaneça próxima do ideal e que as operações tenham desempenho eficiente.
